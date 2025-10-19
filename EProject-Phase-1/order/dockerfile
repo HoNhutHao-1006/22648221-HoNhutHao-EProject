@@ -1,0 +1,11 @@
+FROM node:20 
+WORKDIR /app
+COPY package*.json ./
+# tạo user không phải root
+RUN npm install 
+# copy từ builder
+COPY . .
+# expose port 3000 (chỉnh nếu khác)
+EXPOSE 3002
+# lệnh chạy file auth.js
+CMD ["npm", "start"]
