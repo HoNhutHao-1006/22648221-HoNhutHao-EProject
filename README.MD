@@ -13,3 +13,10 @@ http://localhost:3003/products/API/products
 test: products/API/products
 http://localhost:3003/products/API/products 
 ![alt text](./image/image-4.png)
+
+test: products/api/products/buy
+http://localhost:3003/products/api/products/buy
+![alt text](./image/image.png)
+
+test: http://localhost:3003/products/api/products/buy 
+![alt text](./image/image5.png)
